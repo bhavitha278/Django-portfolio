@@ -23,7 +23,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-as&r-m)7hvt1kle!xdwz#)479f2)(hn(ilx)!7x!sxjrq@gof('
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
 ALLOWED_HOSTS = []
 
@@ -43,7 +43,8 @@ INSTALLED_APPS = [
     'department',
     'course',
     'youtube',
-    'notes'
+    'notes',
+    'portfolio',
 ]
 
 MIDDLEWARE = [

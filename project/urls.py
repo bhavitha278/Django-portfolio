@@ -28,5 +28,6 @@ urlpatterns = [
     path('course/',include('course.urls')),
     path('youtube/',include('youtube.urls')),
     path('notes/',include('notes.urls')),
+    path('portfolio/',include('portfolio.urls')),
 
 ]+static(settings.MEDIA_URL,document_root=settings.MEDIA_ROOT)
