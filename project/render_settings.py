@@ -14,3 +14,13 @@ INSTALLED_APPS = [
 ALLOWED_HOSTS = ['*']
 ROOT_URLCONF = 'project.render_urls'
 DEBUG = True
+MIDDLEWARE.insert(1, 'whitenoise.middleware.WhiteNoiseMiddleware')
+
+STATIC_URL = 'static/'
+STATIC_ROOT = BASE_DIR / 'staticfiles'
+
+STORAGES = {
+    'staticfiles': {
+        'BACKEND': 'whitenoise.storage.CompressedStaticFilesStorage',
+    },
+}
