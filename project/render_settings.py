@@ -24,3 +24,4 @@ STORAGES = {
         'BACKEND': 'whitenoise.storage.CompressedStaticFilesStorage',
     },
 }
+STATICFILES_DIRS = [BASE_DIR / 'portfolio' / 'static']
