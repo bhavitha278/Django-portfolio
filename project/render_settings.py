@@ -7,9 +7,9 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'notes',
+    'portfolio',
 ]
 
-ALLOWED_HOSTS = ['django-notes-management-system-1.onrender.com']
+ALLOWED_HOSTS = ['*']
 
 ROOT_URLCONF = 'project.render_urls'
