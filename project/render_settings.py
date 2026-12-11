@@ -1,3 +1,4 @@
+
 from .settings import *
 
 INSTALLED_APPS = [
@@ -11,5 +12,5 @@ INSTALLED_APPS = [
 ]
 
 ALLOWED_HOSTS = ['*']
-
 ROOT_URLCONF = 'project.render_urls'
+DEBUG = True
